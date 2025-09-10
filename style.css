@@ -1,0 +1,167 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #666666cf;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    direction: rtl;
+}
+
+.form-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+p {
+    margin-bottom: 20px;
+    color: #666;
+    font-size: 14px;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+input[type="text"],
+input[type="file"],
+input[type="submit"],
+input[type="radio"],
+textarea {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.submit {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background-color: #3498db;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.submit:hover {
+    background-color: #2980b9;
+}
+
+#updata {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background-color: #3498db;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#updata:hover {
+    background-color: #2980b9;
+}
+
+/* رسائل الخطأ */
+.error-msg {
+    color: #e74c3c;
+    /* أحمر */
+    background-color: #fdecea;
+    padding: 8px 10px;
+    border: 1px solid #f5c6cb;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+/* رسائل النجاح */
+.success-msg {
+    color: #27ae60;
+    /* أخضر */
+    background-color: #eafaf1;
+    padding: 8px 10px;
+    border: 1px solid #2ecc71;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.Update {
+    width: 100%;
+    background: #3498db;
+    border: none;
+    padding: 12px;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background-color: #3498db;
+    color: #fff;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Validation Error Messages - Dark Mode Friendly */
+.error-msg {
+    background: #2b2f38;
+    /* نفس لون اللوحة الداكنة */
+    color: #ff6b6b;
+    /* أحمر لكن خفيف على الداكن */
+    padding: 6px 10px;
+    /* أقل padding لتكون متناسقة */
+    border-radius: 8px;
+    margin-top: 4px;
+    font-size: 13px;
+    border: 1px solid #ff6b6b33;
+    /* حدود شفافة خفيفة */
+}
